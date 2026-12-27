@@ -62,3 +62,4 @@ Set up your output folder structure before your first batch, so every export lan
 Puma PDF OCR Pro is a product of its respective vendor, and all trademarks belong to their owners. This interview reflects one user's experience. Behavior can differ across versions and document types.
 
 <!-- m:212b64583b -->
+
